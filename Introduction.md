@@ -23,12 +23,18 @@ Variables are properties or characteristics of some event, object, or person tha
 ###Percentiles
 http://www.dummies.com/education/math/statistics/how-to-calculate-percentiles-in-statistics/
 To calculate the kth percentile (where k is any number between zero and one hundred), do the following steps:
+
 1. Order all the values in the data set from smallest to largest.
+
 2. Multiply k percent by the total number of values, n.
+
 3. This number is called the index.
+
 4. If the index obtained in Step 2 is not a whole number, round it up to the nearest whole number and go to Step 4a. If the index obtained in Step 2 is a whole number, go to Step 4b.
+
 4a. Count the values in your data set from left to right (from the smallest to the largest value) until you reach the number indicated by Step 3.
 The corresponding value in your data set is the kth percentile.
+
 4b. Count the values in your data set from left to right until you reach the number indicated by Step 2.
 The kth percentile is the average of that corresponding value in your data set and the value that directly follows it.
 
