@@ -1,0 +1,21 @@
+###What are Statistics?
+Statistics are not just facts and figures. They are techniques & procedures for analyzing, interpreting, displaying & making decision. 
+
+###Descriptive Statistics
+Descriptive statistics are numbers that are used to summarize and describe data. The word "data" refers to the information that has been collected from an experiment, a survey, a historical record, etc.
+ If we are analyzing birth certificates, for example, a descriptive statistic might be the percentage of certificates issued in New York State, or the average age of the mother.
+
+###Populations & Sample
+In statistics, we often rely on a sample --- that is, a small subset of a larger set of data --- to draw inferences about the larger set. The larger set is known as the population from which the sample is drawn.
+
+###Inferential Statistics
+The mathematical procedures whereby we convert information about the sample into intelligent guesses about the population fall under the rubric of inferential statistics. Sampling Procedure rather than results of sampling procedure defines the right behavior. 
+
+###Variables
+Variables are properties or characteristics of some event, object, or person that can take on different values or amounts (as opposed to constants such as π that do not vary).
+ * Independent Variable, When a variable is manipulated by an experimenter, it is called an independent variable.
+ * Dependent Variable, In general, the independent variable is manipulated by the experimenter and its effects on the dependent variable are measured.
+ * Qualitative, Qualitative variables are those that express a qualitative attribute such as hair color, eye color, religion, favorite movie, gender, and so on. The values of a qualitative variable do not imply a numerical ordering.
+ * Quantitative, Quantitative variables are those variables that are measured in terms of numbers. Some examples of quantitative variables are height, weight, and shoe size.
+
+
