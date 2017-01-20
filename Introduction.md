@@ -61,3 +61,4 @@ The histogram is an effective graphical technique for showing both the skewness 
 
 ###Linear Transformations
 y = mx + c
+
