@@ -58,3 +58,6 @@ Skewness is a measure of symmetry, or more precisely, the lack of symmetry. A di
 * _Kurtosis_ is a measure of whether the data are heavy-tailed or light-tailed relative to a normal distribution. That is, data sets with high kurtosis tend to have heavy tails, or outliers. Data sets with low kurtosis tend to have light tails, or lack of outliers. A uniform distribution would be the extreme case.
 
 The histogram is an effective graphical technique for showing both the skewness and kurtosis of data set.
+
+###Linear Transformations
+y = mx + c
