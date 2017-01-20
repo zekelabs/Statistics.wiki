@@ -13,12 +13,12 @@ The mathematical procedures whereby we convert information about the sample into
 
 ###Variables
 Variables are properties or characteristics of some event, object, or person that can take on different values or amounts (as opposed to constants such as π that do not vary).
- * Independent Variable, When a variable is manipulated by an experimenter, it is called an independent variable.
- * Dependent Variable, In general, the independent variable is manipulated by the experimenter and its effects on the dependent variable are measured.
- * Qualitative, Qualitative variables are those that express a qualitative attribute such as hair color, eye color, religion, favorite movie, gender, and so on. The values of a qualitative variable do not imply a numerical ordering.
- * Quantitative, Quantitative variables are those variables that are measured in terms of numbers. Some examples of quantitative variables are height, weight, and shoe size.
+ * _Independent_ , When a variable is manipulated by an experimenter, it is called an independent variable.
+ * _Dependent_ , In general, the independent variable is manipulated by the experimenter and its effects on the dependent variable are measured.
+ * _Qualitative_ , Qualitative variables are those that express a qualitative attribute such as hair color, eye color, religion, favorite movie, gender, and so on. The values of a qualitative variable do not imply a numerical ordering.
+ * _Quantitative_ , Quantitative variables are those variables that are measured in terms of numbers. Some examples of quantitative variables are height, weight, and shoe size.
  * _Discrete_ , Data on discrete scale like 1,2,3 etc.
- * Continuous, Data on continues scale like mean age etc.
+ * _Continuous_ , Data on continues scale like mean age etc.
  
 
 
