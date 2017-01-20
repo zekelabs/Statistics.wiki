@@ -17,5 +17,8 @@ Variables are properties or characteristics of some event, object, or person tha
  * Dependent Variable, In general, the independent variable is manipulated by the experimenter and its effects on the dependent variable are measured.
  * Qualitative, Qualitative variables are those that express a qualitative attribute such as hair color, eye color, religion, favorite movie, gender, and so on. The values of a qualitative variable do not imply a numerical ordering.
  * Quantitative, Quantitative variables are those variables that are measured in terms of numbers. Some examples of quantitative variables are height, weight, and shoe size.
+ * _Discrete_ , Data on discrete scale like 1,2,3 etc.
+ * Continuous, Data on continues scale like mean age etc.
+ 
 
 
