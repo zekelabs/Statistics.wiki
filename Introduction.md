@@ -38,3 +38,23 @@ The corresponding value in your data set is the kth percentile.
 4b. Count the values in your data set from left to right until you reach the number indicated by Step 2.
 The kth percentile is the average of that corresponding value in your data set and the value that directly follows it.
 
+##Distribution
+* Frequency Table
+* Frequency Distribution
+* Probability Distribution
+* Grouped Frequency Distribution
+* Histogram
+* Normal Distribution
+* Positive Skew
+* Negative Skew
+* Leptokurtic
+* Platykurtic
+
+###Measures of Skewness and Kurtosis
+
+* _Skewness and Kurtosis_ A fundamental task in many statistical analyses is to characterize the location and variability of a data set. A further characterization of the data includes skewness and kurtosis.
+Skewness is a measure of symmetry, or more precisely, the lack of symmetry. A distribution, or data set, is symmetric if it looks the same to the left and right of the center point.
+
+* _Kurtosis_ is a measure of whether the data are heavy-tailed or light-tailed relative to a normal distribution. That is, data sets with high kurtosis tend to have heavy tails, or outliers. Data sets with low kurtosis tend to have light tails, or lack of outliers. A uniform distribution would be the extreme case.
+
+The histogram is an effective graphical technique for showing both the skewness and kurtosis of data set.
